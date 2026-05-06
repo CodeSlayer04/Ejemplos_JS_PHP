@@ -1,6 +1,6 @@
 // Función para listar empleados al cargar la página
 function cargarEmpleados() {
-    fetch('../employees/read.php')
+    fetch('employees/read.php')
         .then(response => response.json())
         .then(data => {
             let html = '';
@@ -25,7 +25,7 @@ document.getElementById('formEmpleado').addEventListener('submit', function(e) {
     
     let datos = new FormData(this);
 
-    fetch('../employees/create.php', {
+    fetch('employees/create.php', {
         method: 'POST',
         body: datos
     })
