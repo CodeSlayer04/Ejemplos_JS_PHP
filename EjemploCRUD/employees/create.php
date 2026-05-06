@@ -1,6 +1,6 @@
 <?php
 header("Content-Type: application/json");
-require_once '../config/db.php';
+require_once '../config/connection.php';
 
 if ($_POST) {
     $name = $_POST['name'];
